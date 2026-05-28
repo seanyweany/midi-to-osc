@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "MidiToOsc (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "MidiToOsc (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

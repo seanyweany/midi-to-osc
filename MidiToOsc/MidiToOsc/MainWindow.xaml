@@ -1,0 +1,45 @@
+<Window
+    x:Class="MidiToOsc.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="MIDI to OSC Bridge">
+
+    <Grid Padding="30">
+        <StackPanel Spacing="15" MaxWidth="500" HorizontalAlignment="Left">
+
+            <TextBlock Text="ChamSys OSC Bridge" 
+                       FontSize="24" 
+                       FontWeight="SemiBold" 
+                       Margin="0,0,0,10"/>
+
+            <TextBlock Text="1. Select MIDI Source:" FontWeight="SemiBold"/>
+            <Grid ColumnSpacing="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <ComboBox x:Name="MidiInputDropdown" 
+                          HorizontalAlignment="Stretch"
+                          PlaceholderText="Scanning for ports..."/>
+
+                <Button x:Name="ConnectButton" 
+                        Grid.Column="1" 
+                        Content="Start Listening" 
+                        Style="{StaticResource AccentButtonStyle}"
+                        Click="ConnectButton_Click"/>
+            </Grid>
+
+            <TextBlock Text="2. Live Traffic Log:" FontWeight="SemiBold" Margin="0,15,0,0"/>
+            <Border BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" 
+                    BorderThickness="1" 
+                    CornerRadius="4" 
+                    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+                <ScrollViewer x:Name="LogScroller" Height="300">
+                    <ListView x:Name="TrafficLogList" SelectionMode="None" Padding="10"/>
+                </ScrollViewer>
+            </Border>
+
+        </StackPanel>
+    </Grid>
+</Window>

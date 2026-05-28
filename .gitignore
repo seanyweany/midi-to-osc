@@ -1,0 +1,23 @@
+# Visual Studio Cache
+.vs/
+*.user
+*.suo
+
+# Build and Compilation Output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# WinUI 3 / Windows App SDK Packaging Artifacts
+AppPackages/
+BundleArtifacts/
+*.msix
+*.msixbundle
+*.appx
+*.appxbundle
+_pkginfo.txt
